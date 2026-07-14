@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pashupatinath Temple - Tourism</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">🏛️ Pashupatinath</h2>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#activities">Activities</a></li>
+                <li><a href="#booking">Booking</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Pashupatinath Temple</h1>
+            <p>A Sacred Journey to Nepal's Most Revered Hindu Temple</p>
+            <button class="cta-btn">Explore Now</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Pashupatinath</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Pashupatinath is one of the most sacred Hindu temples dedicated to Lord Shiva, located on the banks of the Bagmati River in Kathmandu, Nepal. It is one of the oldest temples in the world, with architectural elements dating back to 1287 AD.</p>
+                    <p>The temple complex is a UNESCO World Heritage Site and attracts thousands of pilgrims and tourists from around the world every year. The name "Pashupatinath" means "Lord of Animals," reflecting Shiva's role as the protector of all living beings.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature">
+                        <h3>🕉️ Spiritual</h3>
+                        <p>Experience divine spirituality</p>
+                    </div>
+                    <div class="feature">
+                        <h3>🏛️ Historic</h3>
+                        <p>Over 700 years of heritage</p>
+                    </div>
+                    <div class="feature">
+                        <h3>👥 Sacred</h3>
+                        <p>UNESCO World Heritage Site</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Photo Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Main+Temple" alt="Main Temple">
+                    <p>Main Temple Structure</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Bagmati+River" alt="Bagmati River">
+                    <p>Bagmati River Ghats</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Architecture" alt="Architecture">
+                    <p>Ancient Architecture</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/300x200?text=Rituals" alt="Rituals">
+                    <p>Religious Rituals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <h2>Activities & Services</h2>
+            <div class="activities-grid">
+                <div class="activity-card">
+                    <h3>🙏 Temple Tour</h3>
+                    <p>Guided tours through the sacred temple complex with expert guides explaining the history and significance.</p>
+                </div>
+                <div class="activity-card">
+                    <h3>🔔 Ritual Experience</h3>
+                    <p>Participate in or witness daily rituals and prayers performed by dedicated priests.</p>
+                </div>
+                <div class="activity-card">
+                    <h3>📸 Photography</h3>
+                    <p>Capture breathtaking views of the temple and surrounding areas with professional photo guidance.</p>
+                </div>
+                <div class="activity-card">
+                    <h3>🎓 Cultural Workshop</h3>
+                    <p>Learn about Hindu culture, traditions, and mythology through interactive workshops.</p>
+                </div>
+                <div class="activity-card">
+                    <h3>🏃 Adventure Hike</h3>
+                    <p>Trek through the scenic trails around the temple area and explore nearby attractions.</p>
+                </div>
+                <div class="activity-card">
+                    <h3>🍽️ Local Cuisine</h3>
+                    <p>Experience authentic Nepali and Indian vegetarian cuisine at nearby restaurants.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>Book Your Visit</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="activity">Select Activity:</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Choose Activity --</option>
+                        <option value="Temple Tour">Temple Tour</option>
+                        <option value="Ritual Experience">Ritual Experience</option>
+                        <option value="Photography">Photography</option>
+                        <option value="Cultural Workshop">Cultural Workshop</option>
+                        <option value="Adventure Hike">Adventure Hike</option>
+                        <option value="Local Cuisine">Local Cuisine</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Number of Guests:</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" value="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Additional Notes:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Any special requests?"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📍 Location</h3>
+                    <p>Kathmandu, Nepal<br>Bagmati River Banks</p>
+                </div>
+                <div class="footer-section">
+                    <h3>📞 Contact</h3>
+                    <p>Phone: +977-1-4234225<br>Email: info@pashupatinath.org</p>
+                </div>
+                <div class="footer-section">
+                    <h3>⏰ Visiting Hours</h3>
+                    <p>Open 24/7<br>Best visited early morning</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pashupatinath Temple Tourism. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
