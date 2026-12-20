@@ -1,0 +1,910 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="EduCity Nepal explores historical municipal solid waste data and SDG 11 through an accessible research dashboard.">
+  <meta name="theme-color" content="#174c3c">
+  <title>EduCity Nepal | Sustainable Municipal Waste Management</title>
+
+  <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER AND NAVIGATION -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="#home" aria-label="EduCity Nepal home">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span>
+          EduCity <b>Nepal</b>
+          <small>RESEARCH • SDG 11</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#sdg">About SDG 11</a>
+        <a href="#data">Municipal Data</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#sources">Sources</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>
+            SUSTAINABLE CITIES & COMMUNITIES
+          </p>
+
+          <h1>
+            Building Cleaner and More
+            <em>Sustainable</em> Cities
+          </h1>
+
+          <p class="hero-lead">
+            Explore documented historical information about municipal
+            solid waste management in selected cities of Nepal.
+            Understand the evidence, compare available records,
+            and see where better local data is needed.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#data">
+              Explore Municipal Data
+              <span aria-hidden="true">→</span>
+            </a>
+
+            <a class="button button-outline" href="#sdg">
+              Learn About SDG 11
+            </a>
+          </div>
+
+          <p class="hero-note">
+            <span class="status-dot"></span>
+            Research dashboard • Historical secondary data • Sources identified
+          </p>
+        </div>
+
+        <div class="hero-art"
+          aria-label="Illustration of a greener city with buildings, trees and waste sorting bins"
+          role="img">
+
+          <div class="art-sun"></div>
+          <div class="art-cloud cloud-one"></div>
+          <div class="art-cloud cloud-two"></div>
+
+          <div class="city city-back">
+            <i></i><i></i><i></i><i></i>
+          </div>
+
+          <div class="city city-front">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+
+          <div class="tree tree-one">
+            <b></b><i></i>
+          </div>
+
+          <div class="tree tree-two">
+            <b></b><i></i>
+          </div>
+
+          <div class="bins">
+            <span class="bin bin-green">↻</span>
+            <span class="bin bin-cream">♻</span>
+            <span class="bin bin-blue">♲</span>
+          </div>
+
+          <div class="art-caption">
+            A cleaner city starts with better information.
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-bottom container">
+        <span>NEPAL</span>
+        <span>10 MUNICIPALITIES IN SCOPE</span>
+        <span>TRANSPARENT SOURCING</span>
+      </div>
+    </section>
+
+    <!-- SDG 11 SECTION -->
+    <section class="section sdg-section" id="sdg">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">THE GLOBAL GOAL</p>
+          <h2>What is <em>SDG 11?</em></h2>
+          <p>
+            Making cities and human settlements inclusive, safe,
+            resilient and sustainable.
+          </p>
+        </div>
+
+        <div class="sdg-grid">
+
+          <article class="sdg-card sdg-number">
+            <div class="sdg-icon">11</div>
+
+            <div>
+              <p class="eyebrow">UNITED NATIONS</p>
+              <h3>Sustainable Cities and Communities</h3>
+
+              <p>
+                SDG 11 calls for cities that provide safe housing,
+                sustainable transport, inclusive planning,
+                protection of cultural and natural heritage,
+                and reduced environmental impact.
+              </p>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <span class="card-symbol">⌂</span>
+            <h3>Why cities matter</h3>
+
+            <p>
+              Cities concentrate people, services, economic activity
+              and resource consumption. Their planning and infrastructure
+              decisions strongly influence quality of life and
+              environmental outcomes.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="card-symbol">♻</span>
+            <h3>Why waste management matters</h3>
+
+            <p>
+              Reliable collection, safe treatment, reuse, recycling
+              and responsible disposal help reduce pollution
+              and exposure to unmanaged waste.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="stat-callout">
+
+          <div class="stat-big">
+            317 <small>g/person/day</small>
+          </div>
+
+          <div>
+            <h3>Historical national estimate</h3>
+
+            <p>
+              An ADB publication reports an average municipal solid
+              waste generation estimate of 317 grams per person
+              per day, based on a survey of 58 municipalities in 2012.
+              This is a historical national-level estimate, not
+              a current rate or a figure for every municipality.
+            </p>
+
+            <a href="https://www.adb.org/publications/solid-waste-management-nepal-current-status-and-policy-recommendations"
+              target="_blank" rel="noopener">
+              Read the ADB publication ↗
+            </a>
+          </div>
+
+          <span class="stat-year">
+            2012 survey<br>Published 2013
+          </span>
+
+        </div>
+
+        <p class="section-footnote">
+          Unmanaged waste can contribute to blocked drainage,
+          polluted waterways and soil, unpleasant surroundings,
+          and health risks. These are general impacts; this page
+          does not claim to measure their incidence in the selected
+          municipalities.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- MUNICIPAL DATA DASHBOARD -->
+    <section class="section dashboard-section" id="data">
+      <div class="container">
+
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow">EXPLORE THE EVIDENCE</p>
+            <h2>Municipal data <em>dashboard</em></h2>
+            <p>
+              Historical records from selected municipalities.
+              Missing values are intentionally left unavailable.
+            </p>
+          </div>
+
+          <span class="history-pill">◷ HISTORICAL DATA</span>
+        </div>
+
+        <!-- DASHBOARD STATISTICS -->
+        <div class="metric-grid" id="metrics" aria-live="polite">
+
+          <article class="metric-card">
+            <span>Municipalities in scope</span>
+            <strong id="metricMunicipalities">—</strong>
+            <small>Selected municipalities</small>
+          </article>
+
+          <article class="metric-card">
+            <span>Records with waste estimates</span>
+            <strong id="metricAvailable">—</strong>
+            <small>Historical secondary records</small>
+          </article>
+
+          <article class="metric-card">
+            <span>Combined reported generation</span>
+            <strong id="metricWaste">—</strong>
+            <small>tonnes/day • available records only</small>
+          </article>
+
+          <article class="metric-card">
+            <span>Average collection efficiency</span>
+            <strong id="metricEfficiency">—</strong>
+            <small>Only if comparable values exist</small>
+          </article>
+
+        </div>
+
+        <!-- SEARCH AND FILTERS -->
+        <div class="data-toolbar">
+
+          <div class="search-field">
+            <label for="searchInput">Search municipality</label>
+            <input id="searchInput"
+              type="search"
+              placeholder="e.g. Kathmandu"
+              autocomplete="off">
+          </div>
+
+          <div>
+            <label for="provinceFilter">Filter by province</label>
+            <select id="provinceFilter">
+              <option value="">All provinces</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="districtFilter">Filter by district</label>
+            <select id="districtFilter">
+              <option value="">All districts</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="categoryFilter">Waste category</label>
+            <select id="categoryFilter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="sortSelect">Sort records</label>
+            <select id="sortSelect">
+              <option value="name-asc">Municipality A–Z</option>
+              <option value="waste-asc">Waste: low to high</option>
+              <option value="waste-desc">Waste: high to low</option>
+              <option value="year-desc">Survey year: newest first</option>
+            </select>
+          </div>
+
+          <label class="favourites-filter">
+            <input type="checkbox" id="favouritesOnly">
+            Favourites only
+          </label>
+
+          <button class="button button-light reset-button"
+            id="resetFilters" type="button">
+            Reset filters
+          </button>
+
+        </div>
+
+        <div class="results-line">
+          <p id="resultsCount" aria-live="polite">
+            Loading municipal records…
+          </p>
+
+          <p>
+            <span class="legend-dot"></span>
+            Verified secondary source record
+            <span class="legend-hollow"></span>
+            No municipal figure available
+          </p>
+        </div>
+
+        <!-- DYNAMIC MUNICIPAL RECORDS -->
+        <div id="recordsGrid" class="records-grid" aria-live="polite">
+          <p class="loading-message">Loading records…</p>
+        </div>
+
+        <noscript>
+          <p class="notice">
+            JavaScript is required to load and interact with
+            the municipal dataset.
+          </p>
+        </noscript>
+
+      </div>
+    </section>
+
+    <!-- COMPARISON SECTION -->
+    <section class="section comparison-section" id="comparison">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">UNDERSTANDING THE NUMBERS</p>
+          <h2>Compare available <em>records</em></h2>
+          <p>
+            Only municipalities with a published numerical estimate
+            appear in the chart. The estimates are historical and
+            use the source's reported units.
+          </p>
+        </div>
+
+        <div class="comparison-panel">
+
+          <div class="chart-heading">
+            <div>
+              <h3>Estimated municipal waste generation</h3>
+              <p>
+                Metric tonnes per day • Historical estimate
+                attributed to ADB 2013
+              </p>
+            </div>
+
+            <span class="chart-key">
+              <i></i> Tonnes/day
+            </span>
+          </div>
+
+          <div id="wasteChart"
+            class="bar-chart"
+            role="img"
+            aria-label="Horizontal bar chart of historical estimated waste generation by municipality">
+
+            <p>Chart will appear after the dataset loads.</p>
+          </div>
+
+          <p class="chart-note">
+            Chart scale is calculated from the available records.
+            Values should not be interpreted as current waste generation.
+          </p>
+
+        </div>
+
+        <!-- COMPARISON TABLE -->
+        <div class="table-wrap">
+          <table>
+            <caption>
+              Historical municipal waste-generation comparison
+            </caption>
+
+            <thead>
+              <tr>
+                <th scope="col">Municipality</th>
+                <th scope="col">District</th>
+                <th scope="col">Waste generation (tonnes/day)</th>
+                <th scope="col">Per capita (g/person/day)</th>
+                <th scope="col">Population base</th>
+                <th scope="col">Data period</th>
+              </tr>
+            </thead>
+
+            <tbody id="comparisonBody">
+              <tr>
+                <td colspan="6">Loading comparison…</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="interpretation">
+          <strong>How to read this comparison:</strong>
+          These figures are estimates reported for different
+          municipalities in a historical study. They are useful
+          for illustrating reported differences, but do not
+          establish present-day performance. Waste collected
+          and collection efficiency are not supplied here because
+          a comparable, verified value was not available in the
+          cited record used for this dataset.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- METHODOLOGY SECTION -->
+    <section class="section methodology-section" id="methodology">
+      <div class="container methodology-grid">
+
+        <div>
+          <p class="eyebrow">TRANSPARENCY FIRST</p>
+          <h2>Methodology & <em>limitations</em></h2>
+
+          <p class="method-lead">
+            The dashboard separates published secondary information
+            from missing data and future student fieldwork.
+          </p>
+        </div>
+
+        <div class="method-list">
+
+          <article>
+            <span>01</span>
+            <div>
+              <h3>Research approach</h3>
+              <p>
+                Desk-based review of published government,
+                development-partner and academic material on
+                municipal solid waste management in Nepal.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>02</span>
+            <div>
+              <h3>Geographical scope</h3>
+              <p>
+                Kathmandu, Lalitpur, Bharatpur, Pokhara,
+                Biratnagar, Birgunj, Butwal, Bhaktapur,
+                Ratnanagar and Tulsipur.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>03</span>
+            <div>
+              <h3>Data collection</h3>
+              <p>
+                Values shown are secondary historical estimates
+                transcribed from cited publications. No personal
+                survey or municipal field observation is claimed
+                by this project.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>04</span>
+            <div>
+              <h3>Data limitations</h3>
+              <p>
+                Eight selected municipalities have a historical
+                waste-generation value in the cited comparison
+                table. Bhaktapur and Ratnanagar are retained in
+                the scope but show "Data not available".
+                Collection and efficiency fields are not inferred.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>05</span>
+            <div>
+              <h3>Primary vs secondary data</h3>
+              <p>
+                Secondary data has already been collected and
+                published by another organization or researcher.
+                Primary data must be collected directly by the
+                student, for example through a documented
+                municipal interview or approved field survey.
+              </p>
+            </div>
+          </article>
+
+          <article>
+            <span>06</span>
+            <div>
+              <h3>Historical context</h3>
+              <p>
+                Historical estimates must not be treated as
+                current conditions. Definitions, population,
+                boundaries, methods and service coverage may
+                change over time.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="container fieldwork-alert">
+        <span aria-hidden="true">!</span>
+
+        <div>
+          <h3>Student fieldwork still required</h3>
+          <p>
+            The assignment asks for at least 15 records personally
+            collected. This starter dataset does not fulfil that
+            requirement. Collect and document at least 15 genuine
+            primary records, record consent and method where
+            relevant, and have each entry checked before adding
+            it as verified project data.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- DATA UPDATE FORM -->
+    <section class="section update-section" id="suggest-update">
+      <div class="container update-grid">
+
+        <div>
+          <p class="eyebrow">CONTRIBUTE INFORMATION</p>
+          <h2>Suggest a data <em>update</em></h2>
+
+          <p>
+            Share a source-backed correction or new municipal record.
+            Submissions are stored only in this browser and remain
+            unverified until reviewed.
+          </p>
+
+          <div class="unverified-note">
+            <span>i</span>
+            <p>
+              <strong>Important:</strong>
+              User submissions are suggestions, not verified
+              research data. They do not automatically change
+              the published dataset or dashboard statistics.
+            </p>
+          </div>
+        </div>
+
+        <form id="updateForm" class="update-form" novalidate>
+
+          <div class="form-grid">
+
+            <div class="form-field">
+              <label for="formMunicipality">
+                Municipality <span>*</span>
+              </label>
+              <input id="formMunicipality"
+                name="municipality"
+                required
+                maxlength="80">
+              <small class="field-error" id="errMunicipality"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="formDistrict">
+                District <span>*</span>
+              </label>
+              <input id="formDistrict"
+                name="district"
+                required
+                maxlength="80">
+              <small class="field-error" id="errDistrict"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="formYear">
+                Survey / data year <span>*</span>
+              </label>
+              <input id="formYear"
+                name="year"
+                type="number"
+                min="1900"
+                max="2100"
+                required
+                placeholder="e.g. 2023">
+              <small class="field-error" id="errYear"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="formCategory">
+                Waste category <span>*</span>
+              </label>
+
+              <select id="formCategory" name="category" required>
+                <option value="">Select category</option>
+                <option>Mixed municipal solid waste</option>
+                <option>Organic waste</option>
+                <option>Inorganic waste</option>
+                <option>Plastic waste</option>
+                <option>Other / specified in source</option>
+              </select>
+
+              <small class="field-error" id="errCategory"></small>
+            </div>
+
+            <div class="form-field">
+              <label for="formGenerated">
+                Waste generated (tonnes/day)
+              </label>
+              <input id="formGenerated"
+                name="generated"
+                type="number"
+                min="0"
+                step="any"
+                placeholder="Optional">
+            </div>
+
+            <div class="form-field">
+              <label for="formCollected">
+                Waste collected (tonnes/day)
+              </label>
+              <input id="formCollected"
+                name="collected"
+                type="number"
+                min="0"
+                step="any"
+                placeholder="Optional">
+            </div>
+
+            <div class="form-field full-field">
+              <label for="formSource">
+                Source URL <span>*</span>
+              </label>
+              <input id="formSource"
+                name="source"
+                type="url"
+                required
+                placeholder="https://…">
+              <small class="field-error" id="errSource"></small>
+            </div>
+
+            <div class="form-field full-field">
+              <label for="formExplanation">
+                Additional explanation
+              </label>
+              <textarea id="formExplanation"
+                name="explanation"
+                rows="4"
+                maxlength="1000"
+                placeholder="Describe the source, method, units or limitations."></textarea>
+            </div>
+
+          </div>
+
+          <button class="button button-primary" type="submit">
+            Save unverified suggestion
+            <span aria-hidden="true">→</span>
+          </button>
+
+          <p id="formMessage"
+            class="form-message"
+            role="status"
+            aria-live="polite">
+          </p>
+
+        </form>
+
+        <!-- SAVED SUGGESTIONS -->
+        <div class="suggestions-panel full-span">
+
+          <div class="suggestions-heading">
+            <h3>Saved suggestions on this device</h3>
+
+            <button id="clearSuggestions"
+              class="text-button"
+              type="button">
+              Clear suggestions
+            </button>
+          </div>
+
+          <div id="suggestionsList">
+            <p>No suggestions submitted yet.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SOURCES AND REFERENCES -->
+    <section class="section sources-section" id="sources">
+      <div class="container">
+
+        <div class="section-heading">
+          <p class="eyebrow">TRACE EVERY CLAIM</p>
+          <h2>Sources & <em>references</em></h2>
+          <p>
+            Open the publications to review the original context,
+            methods and limitations.
+          </p>
+        </div>
+
+        <div class="source-list">
+
+          <article class="source-item">
+            <span class="source-index">01</span>
+
+            <div>
+              <h3>
+                Solid Waste Management: Current Status and Policy Recommendations
+              </h3>
+
+              <p>Asian Development Bank • 2013</p>
+
+              <p>
+                Historical national estimate and municipal
+                waste-management context. ADB reports a 2012
+                survey across 58 municipalities.
+              </p>
+
+              <a href="https://www.adb.org/publications/solid-waste-management-nepal-current-status-and-policy-recommendations"
+                target="_blank" rel="noopener">
+                Open ADB publication ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="source-item">
+            <span class="source-index">02</span>
+
+            <div>
+              <h3>
+                Solid Waste Management: Challenges and Practices
+                in the Nepalese Context
+              </h3>
+
+              <p>Nepalese journal article • 2021</p>
+
+              <p>
+                Table 1 presents city-level waste estimates and
+                per-capita figures; its footnotes attribute
+                population to CBS 2017 and waste values to ADB 2013.
+              </p>
+
+              <a href="https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+                target="_blank" rel="noopener">
+                Open article PDF ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="source-item">
+            <span class="source-index">03</span>
+
+            <div>
+              <h3>Waste Management Baseline Survey of Nepal 2020</h3>
+
+              <p>
+                Central Bureau of Statistics, Government of Nepal •
+                Survey 2019/20; published 2020
+              </p>
+
+              <p>
+                National baseline information on municipal solid
+                waste quantity, composition and management practices.
+                Do not interpret national aggregates as individual
+                municipality values.
+              </p>
+
+              <a href="https://unstats.un.org/unsd/envstats/Censuses%20and%20Surveys/Waste-Management-Baseline-Survey-of-Nepal-2020.pdf"
+                target="_blank" rel="noopener">
+                Open baseline survey ↗
+              </a>
+            </div>
+          </article>
+
+          <article class="source-item">
+            <span class="source-index">04</span>
+
+            <div>
+              <h3>Data Collection Survey on Waste Management in Nepal</h3>
+
+              <p>
+                Japan International Cooperation Agency • 2023/24 report
+              </p>
+
+              <p>
+                Reviews waste generation estimates and studies from
+                different years for Kathmandu; useful for understanding
+                why estimates must retain their source year.
+              </p>
+
+              <a href="https://openjicareport.jica.go.jp/pdf/1000052788.pdf"
+                target="_blank" rel="noopener">
+                Open JICA report ↗
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="source-disclaimer">
+          This is an academic demonstration website. The listed
+          sources are secondary publications. Always verify the
+          original publication and exact table before submitting
+          the project or adding further data.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <div class="container footer-main">
+
+      <div>
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark">E</span>
+
+          <span>
+            EduCity <b>Nepal</b>
+            <small>RESEARCH • SDG 11</small>
+          </span>
+        </a>
+
+        <p>
+          Making municipal waste information easier to explore,
+          compare and question.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#sdg">About SDG 11</a>
+        <a href="#data">Municipal data</a>
+        <a href="#comparison">Comparison</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#sources">Sources</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Project note</h3>
+
+        <p>
+          Aligned with UN Sustainable Development Goal 11:
+          Sustainable Cities and Communities.
+        </p>
+
+        <p class="footer-disclaimer">
+          Historical secondary data only.
+          Not a current municipal service report.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>
+        © 2026 EduCity Nepal • BIT Web Technology academic project
+      </span>
+
+      <a href="https://sdgs.un.org/goals/goal11"
+        target="_blank" rel="noopener">
+        UN SDG 11 ↗
+      </a>
+    </div>
+
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+{
+  "datasetTitle": "EduCity Nepal municipal waste records",
+  "dataType": "Secondary historical research data; not primary fieldwork",
+  "units": {
+    "totalWasteGenerated": "metric tonnes per day",
+    "perCapitaWasteGrams": "grams per person per day",
+    "population2011": "persons"
+  },
+  "records": [
+    {
+      "id": "NP-ADB-001",
+      "municipality": "Kathmandu",
+      "district": "Kathmandu",
+      "province": "Bagmati",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 975453,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 466.14,
+      "perCapitaWasteGrams": 441.61,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-002",
+      "municipality": "Lalitpur",
+      "district": "Lalitpur",
+      "province": "Bagmati",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 284922,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 84.3,
+      "perCapitaWasteGrams": 371.82,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-003",
+      "municipality": "Bharatpur",
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 280502,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 39.12,
+      "perCapitaWasteGrams": 400.06,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-004",
+      "municipality": "Pokhara",
+      "district": "Kaski",
+      "province": "Gandaki",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 402995,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 117.11,
+      "perCapitaWasteGrams": 441.94,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-005",
+      "municipality": "Biratnagar",
+      "district": "Morang",
+      "province": "Koshi",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 214663,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 58.37,
+      "perCapitaWasteGrams": 284.78,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-006",
+      "municipality": "Birgunj",
+      "district": "Parsa",
+      "province": "Madhesh",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 240922,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 38.17,
+      "perCapitaWasteGrams": 274.46,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-007",
+      "municipality": "Butwal",
+      "district": "Rupandehi",
+      "province": "Lumbini",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 138742,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 27.13,
+      "perCapitaWasteGrams": 224.21,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-ADB-008",
+      "municipality": "Tulsipur",
+      "district": "Dang",
+      "province": "Lumbini",
+      "surveyYear": "2012 (ADB report; population base 2011)",
+      "population2011": 141528,
+      "wasteCategory": "Mixed municipal solid waste",
+      "totalWasteGenerated": 9.31,
+      "perCapitaWasteGrams": 178.32,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available in this record",
+      "dataStatus": "Historical secondary estimate",
+      "source": {
+        "title": "Solid Waste Management: Challenges and Practices in the Nepalese Context (Table 1; values attributed to ADB 2013 and CBS 2017)",
+        "organization": "Nepalese journal article; underlying data attributed to ADB and CBS",
+        "publicationYear": 2021,
+        "url": "https://www.nepjol.info/index.php/hebids/article/download/40185/30620/116753"
+      }
+    },
+    {
+      "id": "NP-NODATA-009",
+      "municipality": "Bhaktapur",
+      "district": "Bhaktapur",
+      "province": "Bagmati",
+      "surveyYear": "Data not available",
+      "population2011": null,
+      "wasteCategory": "Data not available",
+      "totalWasteGenerated": null,
+      "perCapitaWasteGrams": null,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available",
+      "dataStatus": "Municipality included in scope; no verified figure loaded",
+      "source": {
+        "title": "Waste Management Baseline Survey of Nepal 2020 (national baseline; does not establish a Bhaktapur-specific figure in this dataset)",
+        "organization": "Central Bureau of Statistics, Government of Nepal",
+        "publicationYear": 2020,
+        "url": "https://unstats.un.org/unsd/envstats/Censuses%20and%20Surveys/Waste-Management-Baseline-Survey-of-Nepal-2020.pdf"
+      }
+    },
+    {
+      "id": "NP-NODATA-010",
+      "municipality": "Ratnanagar",
+      "district": "Chitwan",
+      "province": "Bagmati",
+      "surveyYear": "Data not available",
+      "population2011": null,
+      "wasteCategory": "Data not available",
+      "totalWasteGenerated": null,
+      "perCapitaWasteGrams": null,
+      "wasteCollected": null,
+      "collectionEfficiency": null,
+      "wasteManagementMethod": "Data not available",
+      "dataStatus": "Municipality included in scope; no verified figure loaded",
+      "source": {
+        "title": "Waste Management Baseline Survey of Nepal 2020 (national baseline; does not establish a Ratnanagar-specific figure in this dataset)",
+        "organization": "Central Bureau of Statistics, Government of Nepal",
+        "publicationYear": 2020,
+        "url": "https://unstats.un.org/unsd/envstats/Censuses%20and%20Surveys/Waste-Management-Baseline-Survey-of-Nepal-2020.pdf"
+      }
+    }
+  ]
+}
